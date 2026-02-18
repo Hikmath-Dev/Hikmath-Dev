@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Hikmath! 👋
+### Smart Contract Developer & Web3 Security Researcher
 
-<!--
-**Hikmath-Dev/Hikmath-Dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🔭 I’m currently working on: Decentralized Finance (DeFi) Protocols
+- 🌱 I’m currently learning: Advanced Solidity & Web3 Auditing
+- 💬 Ask me about: Smart Contracts, Ethereum, and Blockchain Security
+- 📫 LinkedIn: [உங்கள் LinkedIn லிங்க்]
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Skills:
+- **Blockchain:** Ethereum, Polygon
+- **Languages:** Solidity, JavaScript
+- **Tools:** Hardhat, Foundry, Ethers.js
+- 
